@@ -1,0 +1,7 @@
+model/*.pth
+model/*.keras
+Dataset/
+__pycache__/
+*.pyc
+venv/
+.env
